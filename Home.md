@@ -29,6 +29,7 @@ The Artist pillar represents the artist (an individual or a band) who created th
 * followers count
 * image URL
 * ID
+
 ###Relationships
 * Each Artist is associated with zero or more Albums
 * Each Artist is associated with zero or more Tracks. 
