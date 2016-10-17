@@ -46,6 +46,7 @@ The Album pillar refers to a release of music by an Artist to the public. Note t
 * popularity
 * image URL
 * ID
+
 ###Relationships
 * Each Album is associated with at least one Track.
 * Each Album is associated with one and only one Main Artist. A
@@ -62,6 +63,7 @@ The Track pillar refers to a single piece of music. Every track is associated wi
 * preview URL
 * popularity
 * ID
+
 ###Relationships
 Each Track is associated with one and only one Album and one or more Artists. The Track Artists are not necessarily the same as the Album Artists for Track's Album. Also, if a single Artist+Track appears on multiple Albums, it will be represented by different Tracks in the database because a Track is specific to an Album and a releasable/purchasable piece of music. 
 
@@ -72,7 +74,6 @@ The following lookup tables will be accessed by the application.
 
 
 ##Data Issues PROBABLY DELETE
-
 ??????? Idea of a Main Artist?
 what if a single recording/song is on multiple albums
 what if prince doesn't really have a name
@@ -80,6 +81,7 @@ what about the Chain Smokers?
 
 #Functionality Design 
 ##Pages
+There is a Home Page and one page for each of the three pillars of data. The Home page will have a splash screen and provide access to the pillar pages via a menu and also featurettes on the Home Page. Each of the three pillar pages will have a table of data with scrolling and pagination. Note that there are no detail pages for each Artist, Album or Track. From one pillar screen, the user can click on data items in a record/row to get to 
 ##Search
 ##API Sync
 
