@@ -8,6 +8,7 @@ Members
 * Christy Tran
 * Ruben Elizondo
 * Naveen Rajshekhar
+* Stewart Johnson
 
 #Introduction
 
