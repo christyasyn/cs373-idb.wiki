@@ -19,7 +19,9 @@ iMusicDB allows you to search your favorite artists, albums and songs, finding j
 
 #Data Design
 The Data Design consists of three main pillars and several lookup tables. The class diagram can be found on yUML, here.
+
  	for view: http://www.yuml.me/f42abc85
+
         for edit: http://www.yuml.me/edit/f42abc85 
 
 
@@ -40,13 +42,13 @@ The Artist pillar represents the artist (an individual or a band) who created th
 
 ##Pillar #2 - Album
 ###Description
-The Album pillar refers to a release of music by an Artist to the public. Note that this term is different than 'album' in the traditional sense. This definition of Album might be a single, EP, LP, boxed set or any other configuration of releasable, purchasable music. Fields in brackets are not in the database, but are in the grid.
+The Album pillar refers to a release of music by an Artist to the public. Note that this term is different than 'album' in the traditional sense. This definition of Album might be a single, EP, LP, boxed set or any other configuration of releasable, purchasable music. Fields in double dashes are not in the database, but are in the grid.
 ###Data Attributes
 * id (N/A, N/A)
 * image URL (1, link to Album detail)
 * album name (2, link to Album detail)
 * main artist ID (N/A, N/A)
-* <main artist name> (3, link to Artist detail)
+* --main artist name-- (3, link to Artist detail)
 * other artists list (4, links to Artist detail)
 * type
 
@@ -62,12 +64,12 @@ The Track pillar refers to a single piece of music. Every track is associated wi
 * track ID (N/A, N/A)
 * tack name (1, link to Track Detail)
 * main artist ID (N/A, N/A)
-* <main artist name> (2, link to Artist Detail)
+* --main artist name-- (2, link to Artist Detail)
 * additional artists ids    (dictionary, artist: ID)
 * additional artists names (3, links to Artist Detail)
 * track number (3, N/A)
 * album ID (N/A, N/A)
-* <album name> (4, link to Album Detail)
+* --album name-- (4, link to Album Detail)
 * duration (5, N/A)
 * explicit (6, N/A)
 * popularity (7, N/A)
