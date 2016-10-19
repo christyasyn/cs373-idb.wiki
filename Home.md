@@ -76,15 +76,14 @@ The Track pillar refers to a single piece of music. Every track is associated wi
 Each Track is associated with one and only one Album and one or more Artists. The Track Artists are not necessarily the same as the Album Artists for Track's Album. Also, if a single Artist+Track appears on multiple Albums, it will be represented by different Tracks in the database because a Track is specific to an Album and a releasable/purchasable piece of music. 
 
 
-##Data Issues PROBABLY DELETE
-??????? Idea of a Main Artist?
-what if a single recording/song is on multiple albums
-what if prince doesn't really have a name
-what about the Chain Smokers?
 
 #Functionality Design 
 ##Pages
-There is a Home Page and one page for each of the three pillars of data. The Home page will have a splash screen and provide access to the pillar pages via a menu and also featurettes on the Home Page. Each of the three pillar pages will have a table of data with scrolling and pagination. Note that there are no detail pages for each Artist, Album or Track. From one pillar screen, the user can click on data items in a record/row to get to 
+There are three types of pages:
+* Home Page - a splash page that provides access to summary pages and about
+* Summary Page - one of these for each pillar, a grid of summary data
+* Detail Page - one of these for each data item, lists detail, user can follow links between item detail pages
+
 ##Search
 ##API Sync
 
