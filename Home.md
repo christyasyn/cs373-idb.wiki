@@ -18,7 +18,10 @@ iMusicDB allows you to search your favorite artists, albums and songs, finding j
 
 
 #Data Design
-The Data Design consists of three main pillars and several lookup tables.
+The Data Design consists of three main pillars and several lookup tables. The class diagram can be found on yUML, here.
+ 	for view: http://www.yuml.me/f42abc85
+        for edit: http://www.yuml.me/edit/f42abc85 
+
 
 ##Pillar #1 - Artist
 ###Description
@@ -83,6 +86,7 @@ There are three types of pages:
 * Home Page - a splash page that provides access to summary pages and about
 * Summary Page - one of these for each pillar, a grid of summary data
 * Detail Page - one of these for each data item, lists detail, user can follow links between item detail pages
+** NOTE - Detail pages will be included in future releases.
 
 ##Search
 ##API Sync
